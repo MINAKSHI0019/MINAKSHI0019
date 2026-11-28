@@ -57,10 +57,6 @@ Financial customer complaint and response analytics
 using Excel, SQL and Power BI to identify customer
 service trends and business improvement opportunities.
 
-## Currently Working On
-
-- Smart Waste Management System
-- Real-Time Air Quality Dashboard
 
 ## GitHub Statistics
 
