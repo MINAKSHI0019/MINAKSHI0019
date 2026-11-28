@@ -51,11 +51,17 @@ admission data and an interactive Streamlit dashboard.
 [Source Code](https://github.com/MINAKSHI0019/ICU-Bed-Availability-Prediction) |
 [Live Application](https://icu-bed-availability-prediction.streamlit.app/)
 
-### FinTrust 360
+### FinTrust 360 – Financial Analytics
 
-Financial customer complaint and response analytics
-using Excel, SQL and Power BI to identify customer
-service trends and business improvement opportunities.
+A financial customer complaint and response analytics project
+that analyzes 5,000 fictional complaint records to identify
+customer service trends, evaluate response performance
+and recommend business improvements.
+
+**Technologies:** Excel, SQL, Power BI
+
+[View Project](https://github.com/MINAKSHI0019/FinTrust-360-Financial-Analytics)
+
 
 
 ## GitHub Statistics
